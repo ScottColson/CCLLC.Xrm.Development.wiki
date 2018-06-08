@@ -9,10 +9,8 @@ The code is written in C# using VS2017 however many of the newer language featur
 The solution produces the following assemblies which are also available via NuGet:
 
 - [[CCLLCIoCContianer Assembly]]. This is a very lightweight inversion of control container implementation. It is used in both the [[CCLLCXrmSdk Assembly]] and the [[CCLLCXrmWorkflow Assembly]] to inject dependencies. Using a container simplifies maintenance and extensibility of these assemblies.
-- [[CCLLCTelemetry Assembly]]. This assembly provides the components need to capture telemetry information for logging in an external system. It is a lighter implementation of the Application Insights Core Sdk and all the componenets are fully compatible with sandboxed plugins.
 
-
-
+- [[CCLLCTelemetry Assembly]]. This assembly provides the components needed to capture telemetry information for logging in an external system. It is a sandbox safe, implementation of a subset of the [Microsoft\Applicationinsights-dotnet Sdk](https://github.com/Microsoft/ApplicationInsights-dotnet). It is fully compatible with Application Insights, but can also connect to custom telemetry system endpoints with alternate telemetry serialization schemes.
 - [[CCLLCXrmSdk Assembly]]. 
 
 

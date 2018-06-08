@@ -1,4 +1,4 @@
-This project provides a set of commonly used components for Dynamics 365 CRM plugins and workflow activities. 
+This project provides a set of commonly used components for Dynamics 365 CRM plugins and workflow activities. The components included in this solution are compatible with Dynamics CRM version 8/9 and Dynamics 365 (CE).
 
 Key design principles of this project are: Code to interfaces and Inversion of Control. This provides the most extensibility for code that inherits objects from the project.
 

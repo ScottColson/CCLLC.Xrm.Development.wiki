@@ -9,7 +9,7 @@ If you the implementation for an class doesn't meet your needs, you can change i
 
 ## Assemblies
 
-The solution produces the following assemblies which are also available via NuGet:
+The solution produces the following assemblies which are also available via [NuGet](https://www.nuget.org/packages?q=CCLLC):
 
 - [[CCLLCIoCContianer Assembly]]. A very lightweight inversion of control container implementation. It is used in both the [[CCLLCXrmSdk Assembly]] and the [[CCLLCXrmWorkflow Assembly]] to inject dependencies. Using a container simplifies maintenance and extensibility of these assemblies.
 

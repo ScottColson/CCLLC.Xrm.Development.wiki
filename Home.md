@@ -12,7 +12,7 @@ The solution produces the following assemblies which are also available via NuGe
 - [[CCLLCXrmSdk Assembly]]. Creates a standardized plugin development framework including standardized components for: encryption, configuration data access, data caching, and web requests. It also provides a standardized way to capture telemetry in [Application Insights](https://azure.microsoft.com/en-us/services/application-insights/) when desired. This assembly is dependent on the [[CCLLCIoCContianer Assembly]] and the [[CCLLCTelemetry Assembly]] as well as Microsoft.Xrm.Sdk (version 8.0.0.0 or newer.) 
 
 
-- [[CCLLCXrmWorkflow Assembly]]. Builds on [[CCLLCXrmSdk Assembly]] to create a standardized workflow activitiy development framework wiht access to all the same components included in the [[CCLLCXrmSdk Assembly]].
+- [[CCLLCXrmWorkflow Assembly]]. Extends the [[CCLLCXrmSdk Assembly]] to create a standardized workflow activity development framework with access to all the same components.
 
 
 

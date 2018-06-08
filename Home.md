@@ -10,7 +10,7 @@ The solution produces the following assemblies which are also available via NuGe
 
 - [[CCLLCIoCContianer Assembly]]. This is a very lightweight inversion of control container implementation. It is used in both the [[CCLLCXrmSdk Assembly]] and the [[CCLLCXrmWorkflow Assembly]] to inject dependencies. Using a container simplifies maintenance and extensibility of these assemblies.
 
-- [[CCLLCTelemetry Assembly]]. This assembly provides the components needed to capture telemetry information for logging in an external system. It is a sandbox safe, implementation of a subset of the [Microsoft\Applicationinsights-dotnet Sdk](https://github.com/Microsoft/ApplicationInsights-dotnet). It is fully compatible with Application Insights, but can also connect to custom telemetry system endpoints with alternate telemetry serialization schemes.
+- [[CCLLCTelemetry Assembly]]. This assembly provides the components needed to capture telemetry information for logging in an external system. It is a sandbox safe, implementation of a subset of the [Microsoft\Applicationinsights-dotnet Sdk](https://github.com/Microsoft/ApplicationInsights-dotnet). It is fully compatible with [Application Insights](https://azure.microsoft.com/en-us/services/application-insights/), but can also be extended to connect to custom telemetry system endpoints with alternate telemetry serialization schemes.
 - [[CCLLCXrmSdk Assembly]]. 
 
 

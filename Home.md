@@ -6,7 +6,7 @@ The code is written in C# using VS2017 however many of the newer language featur
 
 The solution produces the following assemblies which are also available via Nuget:<p>
 
-- [CCLLCIoCContianer]. This is a very light and small inversion of control container that is compatible with sandboxed plugins and greatly simplifies making the base classes for plugins and workflow activities extensible.
+- [[CCLLC.IoCContianer]]. This is a very light and small inversion of control container that is compatible with sandboxed plugins and greatly simplifies making the base classes for plugins and workflow activities extensible.
   
   
 

@@ -1,6 +1,11 @@
 Welcome to the CCLLC.Xrm.Development wiki!
 
-This project provides a set of reusable and extensible components for creating plugins and workflow activities for Dynamics 365 CRM systems. 
+This project provides a set of commonly used components for Dynamics 365 CRM plugins and workflow activities. 
+
+Key principles of this project are:
+
+- Code to interfaces.
+ all 
 
 The code is written in C# using VS2017 however many of the newer language features are not used to allow compatibility with VS2015. 
 

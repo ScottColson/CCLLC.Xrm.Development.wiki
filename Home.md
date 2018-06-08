@@ -1,5 +1,3 @@
-## CCLLC.Xrm.Development
-
 This project provides a set of commonly used components for Dynamics 365 CRM plugins and workflow activities. 
 
 Key design principles of this project are: Code to interfaces and Inversion of Control. This provides the most extensibility for code that inherits objects from the project.
@@ -11,7 +9,7 @@ The solution produces the following assemblies which are also available via NuGe
 - [[CCLLCIoCContianer Assembly]]. This is a very lightweight inversion of control container implementation. It is used in both the [[CCLLCXrmSdk Assembly]] and the [[CCLLCXrmWorkflow Assembly]] to inject dependencies. Using a container simplifies maintenance and extensibility of these assemblies.
 
 - [[CCLLCTelemetry Assembly]]. This assembly provides the components needed to capture telemetry information for logging in an external system. It is a sandbox safe, implementation of a subset of the [Microsoft\Applicationinsights-dotnet Sdk](https://github.com/Microsoft/ApplicationInsights-dotnet). It is fully compatible with [Application Insights](https://azure.microsoft.com/en-us/services/application-insights/), but can also be extended to connect to custom telemetry system endpoints with alternate telemetry serialization schemes.
-- [[CCLLCXrmSdk Assembly]]. 
+- [[CCLLCXrmSdk Assembly]]. This provides a standardized plugin development framework with access to set of common components used in plugin development including encryption, configuration data access, caching, and web requests. It also provides a standardized way to capture telemetry in [Application Insights](https://azure.microsoft.com/en-us/services/application-insights/). This assembly is dependent on the [[CCLLCIoCContianer Assembly]] and the [[CCLLCTelemetry Assembly]].
 
 
 

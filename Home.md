@@ -10,14 +10,8 @@ The solution produces the following assemblies which are also available via NuGe
 
 - [[CCLLCTelemetry Assembly]]. Provides the components needed to capture telemetry information for logging in an external system. It is a sandbox safe, implementation of a subset of the [Microsoft\Applicationinsights-dotnet Sdk](https://github.com/Microsoft/ApplicationInsights-dotnet). It is fully compatible with [Application Insights](https://azure.microsoft.com/en-us/services/application-insights/), but can also be extended to connect to custom telemetry system endpoints with alternate telemetry serialization schemes.
 - [[CCLLCXrmSdk Assembly]]. Creates a standardized plugin development framework including standardized components for: encryption, configuration data access, data caching, and web requests. It also provides a standardized way to capture telemetry in [Application Insights](https://azure.microsoft.com/en-us/services/application-insights/) when desired. This assembly is dependent on the [[CCLLCIoCContianer Assembly]] and the [[CCLLCTelemetry Assembly]] as well as Microsoft.Xrm.Sdk (version 8.0.0.0 or newer.) 
-
-
-- [[CCLLCXrmWorkflow Assembly]]. Extends the [[CCLLCXrmSdk Assembly]] to create a standardized workflow activity development framework with access to all the same components.
-
-
-
-
-- [[CCLLCXrmUtilities Assembly]].
+- [[CCLLCXrmWorkflow Assembly]]. Extends the [[CCLLCXrmSdk Assembly]] to create a standardized workflow activity development framework with access to all the same components. This assembly is dependent on the [[CCLLCIoCContianer Assembly]], the [[CCLLCTelemetry Assembly]], and the [[CCLLCXrmSdk Assembly]] as well as Microsoft.Xrm.Sdk (version 8.0.0.0 or newer) and Microsoft.Xrm.Sdk.Workflow (version 8.0.0.0 and newer.) 
+- [[CCLLCXrmUtilities Assembly]]. Provides additional reusable components for CRM plugin and workflow activity development. This assembly is dependent on the [[CCLLCXrmSdk Assembly]] as well as Microsoft.Xrm.Sdk (version 8.0.0.0 or newer.)
 
 
 

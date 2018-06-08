@@ -1,1 +1,1 @@
-Under construction.
+To install the default Extension Setting entity that is expected by the CCLLCXrmSdk assembly please install the appropriate solution from the [CCLLC Extension Setting Project](code/someplace).

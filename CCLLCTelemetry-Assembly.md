@@ -1,4 +1,4 @@
-Work In Progress.
+**Work In Progress.**
 
 The telemetry assembly is patterned after the ApplicationInsights-dotnet SDK implementation and much of the code is either a direct copy from similar classes in that repo or at a minimum inspired by work completed there.
 

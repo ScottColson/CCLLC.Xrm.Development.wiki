@@ -5,10 +5,10 @@ The telemetry assembly is patterned after the ApplicationInsights-dotnet SDK imp
 Some key differences between this implementation and the ApplicationInsights-dotnet implementation include:
 * Defined interfaces for all classes.
 * Only supports the following subset of telemetry types: Trace, Event, Exception, Dependency, and Request. All other telemetry types have stubbed out interfaces but no implementation.
-* Simplified the telemetry client implementation and moved telemetry creation to a separate factory class.
-* Replaced the OperationHolder with a specific client implementation that provides a subset of the functionality in the telemetry client.
-* No diagnostic logging for errors that occur in the telemetry system because this will not operate in a sandboxed process.
-* No defined telemetry platform because this will not operate in a sandboxed process. This may be added in as a separate assembly in the future for non-sandboxed applications.
+* Simplified telemetry client implementation with a seperate factory class to create required telemetry items.
+* Reworked implementation for operational telemetry including and operational telemetry client that provides a subset of the functionality in the primary telemetry client.
+* Elimiated diagnostic logging for errors that occur in the telemetry system because sandboxed processes cannot directly write to the event logs.
+* Eliminated telemetry platform implementation because it relies on access to config files that are not available to sandboxed processes.
 
  
 ### Interfaces

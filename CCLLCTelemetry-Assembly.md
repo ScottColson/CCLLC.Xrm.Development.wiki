@@ -14,7 +14,7 @@ Some key differences between this implementation and the ApplicationInsights-dot
 ### Interfaces
 Interfaces are defined for all classes used in the CCLLCTelemetry Assembly. All interfaces are accessible from the CCLLC.Telemetry namespace.
 
-For development organization, interfaces are seperated into the following areas:
+For the sake of organization, interfaces are seperated into the following areas:
 * Client - All interfaces related to the telemetry client implementation.
 * Context
 * Data Contract
